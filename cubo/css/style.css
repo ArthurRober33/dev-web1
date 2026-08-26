@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Urbanist", sans-serif;
+  background-color: #e9eaf8;
+}
+
+body {
+  margin: 0;
+  color: #222;
+}
+
+section {
+  margin: 30px 8px;
+  padding: 50px;
+  border-radius: 7px;
+}
+
+/* HEADER */
+
+header {
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+header img {
+  width: 70px;
+}
+
+header ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+header li {
+  list-style: none;
+}
+
+header a {
+  text-decoration: none;
+  color: #222;
+  font-size: 7px;
+  font-weight: 500;
+}
+
+.btn-1 {
+  background-color: #747ed1;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: white;
+}
+
+/* BANNER */
+
+.banner {
+  height: 193px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #51225e;
+  color: white;
+}
+
+.banner h1 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.banner p {
+  max-width: 190px;
+  margin: 0;
+  font-size: 7px;
+  line-height: 1.5;
+}
+
+/* WEB DESIGN */
+
+.web-design {
+  min-height: 192px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  background-color: white;
+}
+
+.web-design > img {
+  width: 210px;
+  max-width: 45%;
+}
+
+.web-design > div {
+  width: 220px;
+}
+
+.web-design h3 {
+  margin: 0 0 10px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.web-design p {
+  margin: 0 0 12px;
+  font-size: 6px;
+  line-height: 1.6;
+}
+
+.btn-2 {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 15px;
+  background-color: #e9eaf8;
+  color: #747ed1;
+  text-decoration: none;
+  font-size: 6px;
+}
+
+/* VIDEO / SABOR */
+
+.sabor {
+  min-height: 427px;
+  background-color: white;
+  text-align: center;
+}
+
+.sabor > img {
+  display: block;
+  width: 70%;
+  max-width: 350px;
+  margin: 0 auto 35px;
+}
+
+.sabor h2 {
+  max-width: 280px;
+  margin: 0 auto 20px;
+  font-size: 13px;
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+.sabor ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.sabor li {
+  width: 120px;
+  list-style: none;
+}
+
+.sabor li img {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 5px;
+}
+
+.sabor h3 {
+  margin: 0 0 7px;
+  font-size: 7px;
+  font-weight: 600;
+}
+
+.sabor li p {
+  margin: 0;
+  font-size: 6px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+footer {
+  height: 47px;
+  margin: 20px 8px 28px;
+  border-radius: 7px;
+  background-color: #20252b;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 6px;
+}
+
+footer img {
+  width: 9px;
+  height: 9px;
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 600px) {
+  section {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 599px) {
+  header {
+    height: auto;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .web-design {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .web-design > img,
+  .web-design > div {
+    width: 80%;
+    max-width: 300px;
+  }
+
+  .sabor ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
